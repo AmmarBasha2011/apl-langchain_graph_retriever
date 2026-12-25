@@ -1,0 +1,20 @@
+{
+  "name": "langchain_graph_retriever",
+  "package": "langchain-graph-retriever",
+  "version": "1.0.0",
+  "title": "مكتبة langchain_graph_retriever للغة APL",
+  "description": "مكتبة langchain_graph_retriever للغة APL. كلمات عربية للغة APL تلف حزمة langchain_graph_retriever.",
+  "entry": "langchain_graph_retriever_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "langchain-graph-retriever"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "langchain_graph_retriever"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_graph_retriever"
+}
