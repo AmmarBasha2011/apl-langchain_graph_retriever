@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة langchain_graph_retriever للغة APL
 
 مكتبة langchain_graph_retriever للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `langchain_graph_retriever`.
